@@ -1,0 +1,23 @@
+{
+  "model": "cardiffnlp/twitter-xlm-roberta-base-sentiment",
+  "lr": 5e-05,
+  "batch_size": 32,
+  "epochs": 3.0,
+  "seq_len": 128,
+  "exclude_source": [],
+  "class_weights": true,
+  "seed": 42,
+  "val": {
+    "eval_loss": 0.6147,
+    "eval_accuracy": 0.7602,
+    "eval_macro_f1": 0.7604,
+    "eval_weighted_f1": 0.7586,
+    "eval_f1_negative": 0.7643,
+    "eval_f1_neutral": 0.708,
+    "eval_f1_positive": 0.8091,
+    "eval_runtime": 2.6077,
+    "eval_samples_per_second": 1188.416,
+    "eval_steps_per_second": 9.587,
+    "epoch": 1.8711
+  }
+}

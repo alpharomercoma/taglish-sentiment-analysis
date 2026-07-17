@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.guard/
+*.log
+nohup.out
+
+# heavy artifacts — reproducible via the pipeline (see README)
+models/
+data/raw/

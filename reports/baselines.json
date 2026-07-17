@@ -1,0 +1,27 @@
+{
+  "majority": {
+    "val": {
+      "accuracy": 0.4034,
+      "macro_f1": 0.1916,
+      "weighted_f1": 0.2319
+    },
+    "test": {
+      "accuracy": 0.4551,
+      "macro_f1": 0.2085,
+      "weighted_f1": 0.2847
+    }
+  },
+  "tfidf_logreg": {
+    "C": 1.0,
+    "val": {
+      "accuracy": 0.6947,
+      "macro_f1": 0.6942,
+      "weighted_f1": 0.6942
+    },
+    "test": {
+      "accuracy": 0.6296,
+      "macro_f1": 0.6322,
+      "weighted_f1": 0.6292
+    }
+  }
+}
